@@ -46,7 +46,8 @@ register_employee()
 print(employees)
 
 
-"""
+
+#learn to do while loops to repeat a function
 employees = []
 
 def add_employees():
@@ -77,8 +78,40 @@ while True:
         continue
     else:
         break
+"""
+#improving the to do list
+tasks = []
 
+while True:
+    print("\n===== TO-DO LIST =====")
+    print("1. Add Task")
+    print("2. View Tasks")
+    print("3. Delete Task")
+    print("4. Exit")
 
+    choice = input("Select an option: ")
+
+    if choice == "1":
+        add_task = input("Add a task: ")
+        tasks.append(add_task)
+        print("task added")
+
+    elif choice == "2":
+        if tasks == []:
+            print ("tasks is empty")
+        else:
+            for task in tasks:
+                print(task)
+
+    elif choice == "3":
+        print("Deleting tasks...")
+
+    elif choice == "4":
+        print("Goodbye!")
+        break
+
+    else:
+        print("Invalid option!")
 
     
 
